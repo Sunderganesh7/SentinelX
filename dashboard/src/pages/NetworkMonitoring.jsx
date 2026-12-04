@@ -11,6 +11,7 @@ import {
   getNetworkStatus,
   getNetworkStatistics,
   getNetworkEvents,
+  getWebSocketUrl,
   startNetworkMonitor,
   stopNetworkMonitor,
 } from '../api/client'
@@ -86,8 +87,7 @@ export default function NetworkMonitoring({ backendStatus, onHealthCheck }) {
   }, [loadInitial])
 
   useEffect(() => {
-    const proto = window.location.protocol === 'https:' ? 'wss:' : 'ws:'
-    const wsUrl = `${proto}//${window.location.host}/ws/network-monitor`
+    const wsUrl = getWebSocketUrl('/ws/network-monitor')
     let closed = false
 
     const ws = new WebSocket(wsUrl)

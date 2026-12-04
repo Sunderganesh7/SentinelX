@@ -28,7 +28,8 @@ reports/*.png
 reports/anomaly_results.parquet
 
 # Dashboard JSON export — regenerate with: python src/export_data.py
-dashboard/public/data/platform_data.json
+# Committed so static frontend deployments (e.g. Vercel) can serve /data/platform_data.json
+# dashboard/public/data/platform_data.json
 
 # ── Node / React ──────────────────────────────────────────────────────
 dashboard/node_modules/

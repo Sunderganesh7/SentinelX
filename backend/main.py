@@ -185,7 +185,8 @@ app.add_middleware(
     allow_origins=settings.cors_origins,
     allow_credentials=True,
     allow_methods=["GET", "POST", "PATCH", "DELETE", "OPTIONS"],
-    allow_headers=["Content-Type", "Authorization", "X-API-Key", "Accept"],
+    allow_headers=["Content-Type", "Authorization", "X-API-Key", "X-Client-Token", "Accept"],
+    expose_headers=["Content-Disposition"],
 )
 
 security_logger = logging.getLogger("cyberrisk.security")

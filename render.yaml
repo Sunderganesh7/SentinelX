@@ -14,7 +14,7 @@ services:
       - key: SOC_API_KEY
         generateValue: true
       - key: CORS_ORIGINS
-        value: '["http://localhost:3000"]'
+        value: '["http://localhost:3000","https://dashboard-mauve-beta-dsd44xijen.vercel.app"]'
       - key: GEMINI_API_KEY
         sync: false
       - key: VIRUSTOTAL_API_KEY

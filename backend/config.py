@@ -12,7 +12,10 @@ class Settings(BaseSettings):
     """Loads configuration from environment variables and .env."""
 
     database_url: str = f"sqlite:///{(ROOT_DIR / 'cyberrisk.db').as_posix()}"
-    cors_origins: list[str] = ["http://localhost:3000"]
+    cors_origins: list[str] = [
+        "http://localhost:3000",
+        "https://dashboard-mauve-beta-dsd44xijen.vercel.app",
+    ]
 
     # Secrets for upcoming threat-intel & AI phases
     gemini_api_key: Optional[str] = None

@@ -1,4 +1,20 @@
-const API_BASE = '/api'
+const BACKEND_ORIGIN = (
+  import.meta.env.VITE_API_BASE_URL ??
+  (import.meta.env.PROD ? 'https://sentinelx-vniy.onrender.com' : '')
+).replace(/\/+$/, '')
+
+const API_BASE = BACKEND_ORIGIN ? `${BACKEND_ORIGIN}/api` : '/api'
+
+export function getWebSocketUrl(path) {
+  const normalizedPath = path.startsWith('/') ? path : `/${path}`
+  if (BACKEND_ORIGIN) {
+    const url = new URL(BACKEND_ORIGIN)
+    const proto = url.protocol === 'https:' ? 'wss:' : 'ws:'
+    return `${proto}//${url.host}${normalizedPath}`
+  }
+  const proto = window.location.protocol === 'https:' ? 'wss:' : 'ws:'
+  return `${proto}//${window.location.host}${normalizedPath}`
+}
 
 async function request(path, options = {}) {
   const isFormData = options.body instanceof FormData
