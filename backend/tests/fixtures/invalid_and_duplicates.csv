@@ -1,0 +1,12 @@
+session_id,network_packet_size,protocol_type,login_attempts,session_duration,encryption_used,ip_reputation_score,failed_logins,browser_type,unusual_time_access
+AUDIT_OK_01,472,TCP,3,1558.0,DES,0.301569,0,Firefox,0
+AUDIT_BAD_TYPE,abc,TCP,3,100.0,AES,0.5,0,Chrome,0
+AUDIT_EMPTY_VAL,,TCP,3,100.0,AES,0.5,0,Chrome,0
+AUDIT_BAD_PROTO,500,SSH,3,100.0,AES,0.5,0,Chrome,0
+AUDIT_BAD_ENC,500,TCP,3,100.0,RC4,0.5,0,Chrome,0
+AUDIT_NEG_DUR,500,TCP,3,-5.0,AES,0.5,0,Chrome,0
+AUDIT_PKT_ZERO,0,TCP,3,100.0,AES,0.5,0,Chrome,0
+AUDIT_PKT_HUGE,70000,TCP,3,100.0,AES,0.5,0,Chrome,0
+AUDIT_FAIL_GT,500,TCP,2,100.0,AES,0.5,5,Chrome,0
+AUDIT_OK_01,472,TCP,3,1558.0,DES,0.301569,0,Firefox,0
+AUDIT_EXTRA_COL,500,TCP,3,100.0,AES,0.5,0,Chrome,0,EXTRA_VALUE

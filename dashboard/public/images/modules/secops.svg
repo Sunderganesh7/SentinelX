@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" fill="none">
+  <defs>
+    <linearGradient id="bg-secops" x1="0" y1="0" x2="800" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0c1829"/>
+    </linearGradient>
+    <radialGradient id="glow-soar" cx="65%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="320" fill="url(#bg-secops)"/>
+  <rect width="800" height="320" fill="url(#glow-soar)"/>
+  <!-- SOAR Playbook Orchestration Pipeline -->
+  <path d="M310 160 H420 C455 160 455 96 490 96 H610" stroke="#38bdf8" stroke-width="2"/>
+  <path d="M310 160 H610" stroke="#06b6d4" stroke-width="2"/>
+  <path d="M310 160 H420 C455 160 455 224 490 224 H610" stroke="#10b981" stroke-width="2"/>
+  <path d="M610 96 C645 96 645 160 680 160 H740" stroke="#38bdf8" stroke-width="2"/>
+  <path d="M610 224 C645 224 645 160 680 160" stroke="#10b981" stroke-width="2"/>
+  <!-- Playbook Nodes -->
+  <rect x="275" y="138" width="44" height="44" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="495" y="74" width="44" height="44" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="495" y="138" width="44" height="44" rx="10" fill="#082f49" stroke="#00d4ff" stroke-width="2.5"/>
+  <rect x="495" y="202" width="44" height="44" rx="10" fill="#0f172a" stroke="#10b981" stroke-width="2"/>
+  <circle cx="695" cy="160" r="16" fill="#064e3b" stroke="#10b981" stroke-width="2.5"/>
+  <circle cx="695" cy="160" r="6" fill="#34d399"/>
+</svg>

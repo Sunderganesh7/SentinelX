@@ -1,0 +1,728 @@
+/* ── How SentinelX Works — Scoped Premium Dark SOC Styles ───────────────── */
+
+.hiw-page {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding-bottom: 40px;
+}
+
+/* ── Top Utility / Sound Bar ────────────────────────────────────────────── */
+.hiw-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.hiw-breadcrumb {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cyan);
+}
+
+.hiw-sound-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  border: 1px solid var(--border-hi);
+  background: rgba(13, 20, 36, 0.85);
+  color: var(--text-2);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.16s ease, color 0.16s ease, background-color 0.16s ease;
+}
+
+.hiw-audio-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.hiw-volume-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: rgba(13, 20, 36, 0.78);
+}
+
+.hiw-volume-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-2);
+  min-width: 48px;
+}
+
+.hiw-volume-slider {
+  width: 78px;
+  height: 4px;
+  accent-color: var(--cyan);
+  cursor: pointer;
+}
+
+.hiw-volume-slider:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 2px;
+}
+
+.hiw-sound-btn:hover {
+  border-color: var(--cyan);
+  color: var(--text);
+}
+
+.hiw-sound-btn.active {
+  border-color: var(--cyan);
+  background: rgba(0, 212, 255, 0.12);
+  color: #ffffff;
+}
+
+.hiw-sound-btn:focus-visible,
+.hiw-cta-primary:focus-visible,
+.hiw-cta-secondary:focus-visible,
+.hiw-stage-node:focus-visible,
+.hiw-engine-btn:focus-visible,
+.hiw-step-pill:focus-visible,
+.hiw-step-nav-btn:focus-visible,
+.hiw-expand-btn:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 2px;
+}
+
+/* ── Section A: Hero Experience ─────────────────────────────────────────── */
+.hiw-hero {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1px solid rgba(56, 189, 248, 0.24);
+  background: radial-gradient(circle at 18% 20%, rgba(0, 212, 255, 0.11), transparent 45%),
+              radial-gradient(circle at 82% 80%, rgba(99, 102, 241, 0.12), transparent 50%),
+              linear-gradient(145deg, #070d1b 0%, #0b1428 55%, #070c18 100%);
+  padding: 40px 36px;
+  box-shadow: var(--shadow-lg);
+}
+
+.hiw-hero-mesh {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.36;
+  pointer-events: none;
+}
+
+.hiw-node-pulse {
+  animation: hiwPulse 4s ease-in-out infinite;
+}
+
+@keyframes hiwPulse {
+  0%, 100% { opacity: 0.45; }
+  50% { opacity: 0.95; }
+}
+
+.hiw-hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 820px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hiw-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--cyan);
+}
+
+.hiw-hero-title {
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+  color: #ffffff;
+}
+
+.hiw-hero-sub {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text-2);
+  max-width: 720px;
+}
+
+.hiw-indicators {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.hiw-indicator-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  background: rgba(13, 20, 36, 0.72);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.hiw-hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.hiw-cta-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 9px;
+  border: 1px solid rgba(0, 212, 255, 0.5);
+  background: linear-gradient(135deg, #00b8e6, #0284c7);
+  color: #03101f;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.hiw-cta-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(0, 212, 255, 0.24);
+}
+
+.hiw-cta-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 9px;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  background: rgba(13, 20, 36, 0.85);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.16s ease, background-color 0.16s ease, transform 0.16s ease;
+}
+
+.hiw-cta-secondary:hover {
+  border-color: var(--cyan);
+  background: rgba(0, 212, 255, 0.08);
+  transform: translateY(-1px);
+}
+
+/* ── Shared Section Header ──────────────────────────────────────────────── */
+.hiw-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hiw-section-head {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hiw-section-kicker {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--cyan);
+}
+
+.hiw-section-title {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: #ffffff;
+}
+
+.hiw-section-desc {
+  font-size: 13.5px;
+  color: var(--text-2);
+  max-width: 780px;
+  line-height: 1.6;
+}
+
+/* ── Section B: 4 Understanding Cards ───────────────────────────────────── */
+.hiw-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.hiw-glass-card {
+  position: relative;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--bg-glass);
+  backdrop-filter: blur(8px);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color 0.18s ease, transform 0.18s ease, background-color 0.18s ease;
+}
+
+.hiw-glass-card:hover {
+  border-color: rgba(56, 189, 248, 0.36);
+  background: rgba(16, 26, 46, 0.88);
+  transform: translateY(-2px);
+}
+
+.hiw-icon-badge {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* ── Section C: Interactive Architecture Pipeline ───────────────────────── */
+.hiw-pipeline-shell {
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: rgba(10, 16, 31, 0.88);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: var(--shadow);
+}
+
+.hiw-pipeline-track {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 10px;
+  position: relative;
+}
+
+.hiw-stage-node {
+  position: relative;
+  text-align: left;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: rgba(13, 20, 36, 0.92);
+  padding: 13px 12px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: var(--text);
+  transition: border-color 0.16s ease, background-color 0.16s ease, transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.hiw-stage-node:hover {
+  border-color: rgba(56, 189, 248, 0.45);
+  transform: translateY(-2px);
+}
+
+.hiw-stage-node.active {
+  border-color: var(--cyan);
+  background: linear-gradient(160deg, rgba(0, 212, 255, 0.14), rgba(13, 20, 36, 0.95));
+  box-shadow: 0 0 0 1px rgba(0, 212, 255, 0.25), 0 8px 24px rgba(0, 212, 255, 0.12);
+}
+
+.hiw-stage-num {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--cyan);
+}
+
+.hiw-stage-name {
+  font-size: 13px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.hiw-stage-sub {
+  font-size: 11.5px;
+  color: var(--text-2);
+}
+
+.hiw-flow-bar {
+  height: 3px;
+  border-radius: 999px;
+  background: rgba(56, 189, 248, 0.12);
+  overflow: hidden;
+  position: relative;
+}
+
+.hiw-flow-bar-runner {
+  position: absolute;
+  top: 0;
+  left: -30%;
+  width: 30%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, var(--cyan), #6366f1, transparent);
+  animation: hiwFlow 3.2s linear infinite;
+}
+
+@keyframes hiwFlow {
+  0% { left: -30%; }
+  100% { left: 100%; }
+}
+
+.hiw-parallel-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.hiw-parallel-card {
+  border-radius: 10px;
+  border: 1px dashed rgba(168, 85, 247, 0.35);
+  background: rgba(168, 85, 247, 0.05);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.hiw-parallel-tag {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: #c084fc;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.hiw-stage-detail {
+  border-radius: 10px;
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  background: rgba(7, 12, 24, 0.9);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.hiw-io-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.hiw-io-box {
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: rgba(13, 20, 36, 0.78);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hiw-io-label {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--cyan);
+}
+
+.hiw-tech-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.hiw-tech-chip {
+  padding: 3px 9px;
+  border-radius: 6px;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  background: rgba(18, 28, 48, 0.9);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text);
+}
+
+.hiw-expand-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-start;
+  padding: 6px 11px;
+  border-radius: 7px;
+  border: 1px solid var(--border-hi);
+  background: rgba(0, 212, 255, 0.07);
+  color: var(--cyan);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hiw-tech-drawer {
+  border-radius: 8px;
+  border: 1px solid rgba(99, 102, 241, 0.3);
+  background: rgba(99, 102, 241, 0.07);
+  padding: 12px 14px;
+  font-size: 12.5px;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* ── Section D: 8 Core Engines ──────────────────────────────────────────── */
+.hiw-engines-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.hiw-engine-card {
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--bg-glass);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  transition: border-color 0.16s ease, transform 0.16s ease;
+}
+
+.hiw-engine-card:hover,
+.hiw-engine-card.expanded {
+  border-color: rgba(56, 189, 248, 0.42);
+  transform: translateY(-2px);
+}
+
+.hiw-engine-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 7px 11px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: rgba(18, 28, 48, 0.85);
+  color: var(--cyan);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hiw-engine-btn:hover {
+  border-color: var(--cyan);
+}
+
+/* ── Section E: Interactive Threat Walkthrough ──────────────────────────── */
+.hiw-walkthrough-box {
+  border-radius: var(--radius);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  background: rgba(10, 16, 31, 0.92);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  box-shadow: var(--shadow);
+}
+
+.hiw-stepper-bar {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.hiw-step-pill {
+  padding: 8px 6px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: rgba(13, 20, 36, 0.9);
+  color: var(--text-2);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.15s ease;
+}
+
+.hiw-step-pill.done {
+  border-color: rgba(16, 185, 129, 0.35);
+  color: #34d399;
+}
+
+.hiw-step-pill.active {
+  border-color: var(--cyan);
+  background: rgba(0, 212, 255, 0.14);
+  color: #ffffff;
+}
+
+.hiw-walkthrough-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 16px;
+}
+
+.hiw-step-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.hiw-step-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border-hi);
+  background: rgba(13, 20, 36, 0.9);
+  color: var(--text);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hiw-step-nav-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.hiw-step-nav-btn.primary {
+  background: linear-gradient(135deg, #00b8e6, #0284c7);
+  color: #03101f;
+  border-color: rgba(0, 212, 255, 0.5);
+}
+
+/* ── Section F: Risk Scoring & Measurements ─────────────────────────────── */
+.hiw-tier-bar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.hiw-tier-seg {
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.hiw-factor-row {
+  display: grid;
+  grid-template-columns: 200px 1fr 56px;
+  align-items: center;
+  gap: 12px;
+  font-size: 12.5px;
+}
+
+.hiw-factor-track {
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.14);
+  overflow: hidden;
+}
+
+.hiw-factor-fill {
+  height: 100%;
+  border-radius: 999px;
+}
+
+/* ── Section G: Capability Matrix ───────────────────────────────────────── */
+.hiw-matrix-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+/* ── Section H: Final CTA ───────────────────────────────────────────────── */
+.hiw-final-cta {
+  border-radius: 16px;
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.08), rgba(99, 102, 241, 0.08), rgba(13, 20, 36, 0.95));
+  padding: 34px 28px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+/* ── Responsive Breakpoints ─────────────────────────────────────────────── */
+@media (max-width: 1120px) {
+  .hiw-pipeline-track {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .hiw-engines-grid,
+  .hiw-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .hiw-stepper-bar {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .hiw-hero {
+    padding: 26px 20px;
+  }
+  .hiw-pipeline-track,
+  .hiw-parallel-row,
+  .hiw-io-grid,
+  .hiw-engines-grid,
+  .hiw-grid-4,
+  .hiw-walkthrough-grid,
+  .hiw-matrix-grid,
+  .hiw-tier-bar {
+    grid-template-columns: 1fr;
+  }
+  .hiw-stepper-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .hiw-factor-row {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hiw-node-pulse,
+  .hiw-flow-bar-runner {
+    animation: none !important;
+  }
+  .hiw-glass-card,
+  .hiw-stage-node,
+  .hiw-engine-card,
+  .hiw-cta-primary,
+  .hiw-cta-secondary {
+    transition: none !important;
+  }
+}

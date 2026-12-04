@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" fill="none">
+  <defs>
+    <linearGradient id="bg-vuln" x1="0" y1="0" x2="800" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#141124"/>
+    </linearGradient>
+    <radialGradient id="glow-vuln" cx="65%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="320" fill="url(#bg-vuln)"/>
+  <rect width="800" height="320" fill="url(#glow-vuln)"/>
+  <!-- CVE Matrix Blocks -->
+  <g stroke="#334155" stroke-width="1">
+    <rect x="430" y="66" width="52" height="52" rx="8" fill="#0f172a" stroke="#a855f7" stroke-opacity="0.5"/>
+    <rect x="498" y="66" width="52" height="52" rx="8" fill="#1e1b4b" stroke="#ef4444"/>
+    <rect x="566" y="66" width="52" height="52" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <rect x="634" y="66" width="52" height="52" rx="8" fill="#0f172a" stroke="#334155"/>
+    <rect x="430" y="134" width="52" height="52" rx="8" fill="#0f172a" stroke="#f59e0b"/>
+    <rect x="498" y="134" width="52" height="52" rx="8" fill="#0f172a" stroke="#a855f7"/>
+    <rect x="566" y="134" width="52" height="52" rx="8" fill="#082f49" stroke="#10b981"/>
+    <rect x="634" y="134" width="52" height="52" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <rect x="430" y="202" width="52" height="52" rx="8" fill="#0f172a" stroke="#334155"/>
+    <rect x="498" y="202" width="52" height="52" rx="8" fill="#0f172a" stroke="#10b981" stroke-opacity="0.5"/>
+    <rect x="566" y="202" width="52" height="52" rx="8" fill="#0f172a" stroke="#f59e0b" stroke-opacity="0.5"/>
+    <rect x="634" y="202" width="52" height="52" rx="8" fill="#1e1b4b" stroke="#a855f7"/>
+  </g>
+  <circle cx="524" cy="92" r="8" fill="#ef4444"/>
+  <circle cx="592" cy="160" r="8" fill="#10b981"/>
+</svg>

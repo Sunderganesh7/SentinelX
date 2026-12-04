@@ -1,0 +1,7 @@
+session_id,network_packet_size,protocol_type,login_attempts,session_duration,encryption_used,ip_reputation_score,failed_logins,browser_type,unusual_time_access
+AUDIT_NORM_01,472,TCP,3,1558.0,DES,0.301569,0,Firefox,0
+AUDIT_ATK_01,950,ICMP,10,120.5,None,0.12,7,Unknown,1
+AUDIT_HIGHRISK_NORM_01,472,ICMP,12,1558.0,None,0.05,0,Firefox,1
+AUDIT_UNUSUAL_LOGIN_01,600,TCP,13,300.0,AES,0.65,5,Chrome,1
+AUDIT_WEAK_ENC_01,512,TCP,2,240.0,DES,0.80,0,Edge,0
+AUDIT_RISKY_PROTO_01,512,ICMP,2,240.0,AES,0.80,0,Safari,0

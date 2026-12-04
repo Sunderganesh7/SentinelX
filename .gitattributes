@@ -1,0 +1,12 @@
+# Normalise line endings to LF in the repo, CRLF on checkout (Windows)
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Treat binary files as binary (no line-ending conversion)
+*.pkl binary
+*.parquet binary
+*.png binary
+*.jpg binary
+*.json text eol=lf

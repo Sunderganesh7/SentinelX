@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" fill="none">
+  <defs>
+    <linearGradient id="bg-pos" x1="0" y1="0" x2="800" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#07191a"/>
+    </linearGradient>
+    <radialGradient id="glow-pos" cx="68%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="320" fill="url(#bg-pos)"/>
+  <rect width="800" height="320" fill="url(#glow-pos)"/>
+  <!-- Posture Gauge Arcs -->
+  <circle cx="585" cy="160" r="108" stroke="#1e293b" stroke-width="10"/>
+  <path d="M477 160 A108 108 0 1 1 668 228" stroke="#10b981" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="585" cy="160" r="76" stroke="#0891b2" stroke-width="2" stroke-dasharray="6 5" opacity="0.65"/>
+  <circle cx="585" cy="160" r="42" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="2"/>
+  <path d="M571 160 L581 170 L601 149" stroke="#34d399" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

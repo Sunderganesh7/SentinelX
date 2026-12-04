@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" fill="none">
+  <defs>
+    <linearGradient id="bg-ids" x1="0" y1="0" x2="800" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#130f1e"/>
+    </linearGradient>
+    <radialGradient id="glow-ids" cx="66%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#06b6d4" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="320" fill="url(#bg-ids)"/>
+  <rect width="800" height="320" fill="url(#glow-ids)"/>
+  <!-- Shield Perimeter -->
+  <path d="M560 44 L665 82 V162 C665 224 618 265 560 284 C502 265 455 224 455 162 V82 Z" fill="#0b1322" fill-opacity="0.7" stroke="#38bdf8" stroke-width="2"/>
+  <path d="M560 66 L645 97 V160 C645 210 607 244 560 260 C513 244 475 210 475 160 V97 Z" stroke="#0891b2" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <!-- Packet Inspection Vectors -->
+  <g stroke-width="1.8">
+    <line x1="250" y1="108" x2="452" y2="108" stroke="#ef4444" stroke-dasharray="6 4"/>
+    <line x1="210" y1="160" x2="452" y2="160" stroke="#38bdf8"/>
+    <line x1="280" y1="212" x2="452" y2="212" stroke="#10b981"/>
+  </g>
+  <circle cx="452" cy="108" r="6" fill="#ef4444"/>
+  <circle cx="452" cy="160" r="6" fill="#38bdf8"/>
+  <circle cx="452" cy="212" r="6" fill="#10b981"/>
+  <!-- Inner Core -->
+  <circle cx="560" cy="160" r="22" fill="#082f49" stroke="#00d4ff" stroke-width="2"/>
+  <path d="M551 160 L558 167 L571 153" stroke="#00d4ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

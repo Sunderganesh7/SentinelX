@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" fill="none">
+  <defs>
+    <linearGradient id="bg-anom" x1="0" y1="0" x2="800" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0d1424"/>
+    </linearGradient>
+    <radialGradient id="glow-outlier" cx="68%" cy="38%" r="32%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-cluster" cx="40%" cy="62%" r="35%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="320" fill="url(#bg-anom)"/>
+  <rect width="800" height="320" fill="url(#glow-outlier)"/>
+  <rect width="800" height="320" fill="url(#glow-cluster)"/>
+  <!-- Boundary contours -->
+  <ellipse cx="360" cy="195" rx="190" ry="88" stroke="#1e3a5f" stroke-width="1.2" stroke-dasharray="6 4"/>
+  <ellipse cx="360" cy="195" rx="125" ry="56" stroke="#0891b2" stroke-width="1.2" opacity="0.55"/>
+  <!-- Normal cluster points -->
+  <g fill="#38bdf8" opacity="0.7">
+    <circle cx="305" cy="188" r="3.5"/><circle cx="332" cy="175" r="4"/><circle cx="355" cy="205" r="3"/>
+    <circle cx="380" cy="182" r="4.5"/><circle cx="402" cy="210" r="3.5"/><circle cx="340" cy="220" r="3"/>
+    <circle cx="368" cy="168" r="3"/><circle cx="322" cy="208" r="3.5"/><circle cx="420" cy="185" r="3"/>
+    <circle cx="285" cy="200" r="3"/><circle cx="390" cy="198" r="4"/><circle cx="350" cy="186" r="3.5"/>
+    <circle cx="438" cy="208" r="3"/><circle cx="268" cy="182" r="2.5"/><circle cx="412" cy="166" r="3"/>
+  </g>
+  <!-- Outlier radar rings -->
+  <circle cx="595" cy="108" r="56" stroke="#f59e0b" stroke-width="1" stroke-opacity="0.3"/>
+  <circle cx="595" cy="108" r="36" stroke="#f59e0b" stroke-width="1.2" stroke-opacity="0.55" stroke-dasharray="4 3"/>
+  <line x1="405" y1="180" x2="595" y2="108" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.7"/>
+  <circle cx="595" cy="108" r="11" fill="#451a03" stroke="#f59e0b" stroke-width="2.5"/>
+  <circle cx="595" cy="108" r="4.5" fill="#fbbf24"/>
+  <!-- Secondary anomaly -->
+  <circle cx="678" cy="228" r="24" stroke="#ef4444" stroke-width="1" stroke-opacity="0.4"/>
+  <circle cx="678" cy="228" r="7" fill="#450a0a" stroke="#ef4444" stroke-width="2"/>
+</svg>
